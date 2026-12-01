@@ -1,3 +1,18 @@
+- id: "2026-kobayashiArithmeticPFKoszul"
+  type: "preprint"
+  title: "Arithmetic pseudo-Frobenius numbers and Koszul homology in numerical semigroup rings"
+  authors:
+    - "Toshinori Kobayashi"
+    - "Naoyuki Matsuoka"
+  journal: "submitted"
+  volume: ""
+  number: ""
+  pages: ""
+  year: 2026
+  doi: ""
+  arxiv: "2611.39469"
+  link: ""
+
 - id: "2026-hoangTracesPowersCanonical"
   type: "preprint"
   title: "Traces of powers of canonical ideals"
