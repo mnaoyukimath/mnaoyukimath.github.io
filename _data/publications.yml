@@ -1,3 +1,18 @@
+- id: "2026-endoGotoGGLTensor"
+  type: "preprint"
+  title: "Goto rings and generalized Gorenstein rings arising from tensor products over a discrete valuation ring"
+  authors:
+    - "Naoki Endo"
+    - "Naoyuki Matsuoka"
+  journal: "preprint"
+  volume: ""
+  number: ""
+  pages: ""
+  year: 2026
+  doi: ""
+  arxiv: "2612.49706"
+  link: ""
+
 - id: "2026-kobayashiArithmeticPFKoszul"
   type: "preprint"
   title: "Arithmetic pseudo-Frobenius numbers and Koszul homology in numerical semigroup rings"
